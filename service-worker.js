@@ -19,6 +19,9 @@ const urlsToCache = [
   "/assets/music/Conor Maynard - For the Night (Lyrics) 4.mp3",
   "/assets/music/Loren Allred - NEVER ENOUGH (LYRIC VIDEO) [The Greatest Showman Soundtrack] 4.mp3",
   "/assets/music/Starting Over Again.mp3",
+  "/assets/music/STAYC(스테이씨) 'SO BAD' MV 4.mp3",
+  "/assets/music/Dreamcatcher (드림캐쳐) 'PIRI' (피리) MV.mp3",
+  "/assets/music/Percuma - Mahalini _ Lyrics _ Lirik.mp3",
   "/styles.css",
   "/script.js",
 ];
